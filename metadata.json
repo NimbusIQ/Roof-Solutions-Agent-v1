@@ -1,0 +1,8 @@
+{
+  "description": "Nimbus IQ AI Solutions Architect - Orchestrating Agent-X hierarchies for roofing and business automation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "Nimbusroofing.com v3 Solutions Lab"
+}

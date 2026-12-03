@@ -1,0 +1,35 @@
+{
+  "name": "nimbus-iq-ai-solutions-lab",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "@types/d3": "^7.4.3",
+    "classnames": "^2.5.1",
+    "d3": "^7.9.0",
+    "eventemitter3": "^5.0.1",
+    "lodash": "^4.17.21",
+    "lucide-react": "^1.14.0",
+    "motion": "^12.38.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-select": "^5.10.2",
+    "react-syntax-highlighter": "^16.1.0",
+    "three": "^0.182.0",
+    "tone": "^15.1.22",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
